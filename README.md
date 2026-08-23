@@ -1,8 +1,8 @@
 ## 0lá! 👋
 
-💻 Desenvolvedor em constante evolução<br/>
+💻 Desenvolvedor Backend<br/>
 🎓 Sistemas de Informação — UEG<br/>
-📂 Projetos de estudo e pessoais.<br/>
+📂 Projetos para faculdade e pessoais.<br/>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rubens_don) 
